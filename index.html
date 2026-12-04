@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eaf4ff">
-  <meta name="description" content="Md Monjurul Islam Shanto — Software Developer. Backend engineering, web applications, and Bangla NLP.">
-  <title>Md Monjurul Islam Shanto — Software Developer</title>
+  <meta name="description" content="Md Monjurul Islam Shanto — early-career software developer focused on Python, Django, and backend engineering.">
+  <title>Md Monjurul Islam Shanto — Python & Django Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -13,130 +13,244 @@
   <script defer src="script.js"></script>
 </head>
 <body>
-  <div class="reading-progress"><span id="progressBar"></span></div>
-  <aside class="profile-rail">
-    <a class="mini-brand" href="#home" aria-label="Back to top"><span>MS</span></a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <aside class="profile-rail" aria-label="Profile and site navigation">
+    <a class="mini-brand" href="#home" aria-label="Md Monjurul Islam Shanto, back to top"><span>MS</span></a>
     <div class="rail-profile">
-      <img src="https://avatars.githubusercontent.com/u/129585647?v=4" alt="Profile avatar of Md Monjurul Islam Shanto">
+      <img src="https://avatars.githubusercontent.com/u/129585647?v=4" alt="GitHub profile photo of Md Monjurul Islam Shanto" width="78" height="78">
       <h2>Md Monjurul<br>Islam Shanto</h2>
-      <p>Software Developer</p>
-      <span class="availability"><i></i> Open to opportunities</span>
+      <p>Early-career Software Developer</p>
+      <span class="availability"><i aria-hidden="true"></i> Seeking junior developer roles</span>
     </div>
-    <div class="rail-socials">
-      <a href="https://github.com/shanto137644" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
-      <a href="mailto:mdmonjurulislamshanto7@gmail.com" aria-label="Email">@</a>
-      <a href="https://shanto137644.github.io/md-monjurul-islam-portfolio/" target="_blank" rel="noreferrer" aria-label="Portfolio">↗</a>
+    <div class="rail-socials" aria-label="Contact links">
+      <a href="https://github.com/shanto137644" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GH</a>
+      <a href="mailto:mdmonjurulislamshanto7@gmail.com" aria-label="Send email">@</a>
     </div>
-    <span class="rail-caption">BASED IN DHAKA, BANGLADESH</span>
-    <nav class="rail-nav" aria-label="Portfolio navigation">
+    <span class="rail-caption">DHAKA, BANGLADESH</span>
+    <nav class="rail-nav" aria-label="Portfolio sections">
       <a class="active" href="#home"><span>01</span> Home</a>
       <a href="#about"><span>02</span> About</a>
-      <a href="#work"><span>03</span> Selected work</a>
+      <a href="#projects"><span>03</span> Projects</a>
       <a href="#experience"><span>04</span> Experience</a>
       <a href="#skills"><span>05</span> Skills</a>
-      <a href="#contact"><span>06</span> Contact</a>
+      <a href="#education"><span>06</span> Education</a>
+      <a href="#contact"><span>07</span> Contact</a>
     </nav>
     <div class="rail-bottom">
-      <a href="https://github.com/shanto137644" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+      <a href="https://github.com/shanto137644" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
       <small>© <span id="year"></span> SHANTO</small>
     </div>
   </aside>
 
-  <main class="site-main">
+  <main class="site-main" id="main-content">
     <header class="topbar">
-      <a class="topbar-wordmark" href="#home">SHANTO<span>.</span></a>
-      <nav class="top-nav" aria-label="Top navigation">
-        <a href="#work">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a class="topbar-wordmark" href="#home" aria-label="Shanto, back to top">SHANTO<span>.</span></a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
       </nav>
-      <a class="top-cta" href="mailto:mdmonjurulislamshanto7@gmail.com">Let's talk <span>↗</span></a>
-      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu" aria-expanded="false">☰</button>
+      <a class="top-cta" href="mailto:mdmonjurulislamshanto7@gmail.com">Contact me <span aria-hidden="true">↗</span></a>
+      <button class="mobile-menu" id="mobileMenu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobileNavPanel">☰</button>
+      <nav class="mobile-nav-panel" id="mobileNavPanel" aria-label="Mobile navigation" hidden>
+        <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
     </header>
 
-    <section class="hero" id="home">
-      <div class="hero-sky"></div>
-      <div class="hero-overlay"></div>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-sky" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-inner">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> SOFTWARE DEVELOPER <b>·</b> DHAKA, BANGLADESH</div>
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> PYTHON · DJANGO · BACKEND ENGINEERING <b>·</b> DHAKA</div>
         <p class="hero-greeting">Hello, I'm Md Monjurul Islam Shanto.</p>
-        <h1>I build software<br>that makes <em>sense.</em></h1>
-        <p class="hero-description">I turn ideas into useful digital experiences through thoughtful engineering, clean code, and a curiosity for how things work.</p>
+        <h1 id="hero-title">Early-career developer.<br><em>Backend-minded.</em></h1>
+        <p class="hero-description">I build practical web applications with Python and Django, and enjoy working on the logic, data, and workflows behind reliable software.</p>
+        <p class="role-target">Seeking junior Python/Django Developer, Backend Developer, and Software Engineer opportunities.</p>
         <div class="hero-actions">
-          <a class="primary-button" href="#work">Explore my work <span>↗</span></a>
-          <a class="text-button" href="#about">A little about me <span>↓</span></a>
+          <a class="primary-button" href="#projects">View selected projects <span aria-hidden="true">↗</span></a>
+          <a class="text-button" href="mailto:mdmonjurulislamshanto7@gmail.com">Contact me <span aria-hidden="true">↗</span></a>
+          <button class="resume-placeholder" type="button" disabled aria-describedby="resume-note">Résumé PDF <span aria-hidden="true">↓</span></button>
         </div>
+        <p class="resume-note" id="resume-note">Résumé download coming soon — an updated PDF is needed.</p>
         <div class="hero-foot"><span>SCROLL TO EXPLORE</span><span>PYTHON · DJANGO · SOFTWARE ENGINEERING</span></div>
       </div>
-      <div class="floating-note note-one"><span class="note-icon">⌘</span><div><b>Curious mind</b><small>Always learning, always building</small></div></div>
-      <div class="floating-note note-two"><span class="note-icon">✳</span><div><b>Backend focused</b><small>Making systems work beautifully</small></div></div>
+      <div class="floating-note note-one" aria-hidden="true"><span class="note-icon">⌘</span><div><b>Practical problem-solving</b><small>Build, test, refine</small></div></div>
+      <div class="floating-note note-two" aria-hidden="true"><span class="note-icon">✳</span><div><b>Backend development</b><small>Logic, data, workflows</small></div></div>
     </section>
 
-    <section class="content-section about-section" id="about">
-      <div class="section-heading"><span>01 / A LITTLE INTRODUCTION</span><i></i></div>
+    <section class="content-section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><span>01 / ABOUT</span><i aria-hidden="true"></i></div>
       <div class="about-grid">
-        <div><p class="serif-heading">Thoughtful by design.<br><em>Curious by nature.</em></p></div>
+        <div><h2 class="serif-heading" id="about-title">Thoughtful by design.<br><em>Curious by nature.</em></h2></div>
         <div class="about-copy">
           <p class="large-copy">I'm a Computer Science and Engineering graduate from the International University of Business Agriculture and Technology (IUBAT).</p>
-          <p>I enjoy building practical software, exploring backend engineering, and turning complex problems into clear, useful applications. My interests also include natural language processing and language technology.</p>
-          <p>Currently, I'm gaining professional experience as a Software Development Intern at IBIZN while continuing to grow as an engineer.</p>
-          <a class="inline-link" href="https://github.com/shanto137644" target="_blank" rel="noreferrer">More on GitHub <span>↗</span></a>
+          <p>My main interests are Python development, Django, backend engineering, and building web applications with clear business workflows. I enjoy understanding a problem, modeling the process, and turning it into software that people can use.</p>
+          <p>I'm currently a Software Development Intern at IBIZN, where my recorded responsibilities include developing applications with Python and Django and working with designers on responsive interfaces.</p>
+          <a class="inline-link" href="https://github.com/shanto137644" target="_blank" rel="noopener noreferrer">Explore my GitHub repositories <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="stat-strip">
-        <div><strong>3.83<span>/4.00</span></strong><small>ACADEMIC CGPA</small></div>
+      <div class="stat-strip" aria-label="Education summary">
+        <div><strong>3.83<span>/4.00</span></strong><small>CGPA</small></div>
         <div><strong>BCSE</strong><small>DEGREE</small></div>
         <div><strong>2026</strong><small>GRADUATION YEAR</small></div>
         <div><strong>IUBAT</strong><small>UNIVERSITY</small></div>
       </div>
     </section>
 
-    <section class="content-section work-section" id="work">
-      <div class="section-heading"><span>02 / SELECTED WORK</span><i></i></div>
-      <div class="section-intro"><p class="serif-heading">Ideas made<br><em>tangible.</em></p><p class="section-intro-copy">A few projects and research directions that reflect what I enjoy working on: useful systems, thoughtful architecture, and language technology.</p></div>
+    <section class="content-section work-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><span>02 / SELECTED PROJECTS</span><i aria-hidden="true"></i></div>
+      <div class="section-intro"><h2 class="serif-heading" id="projects-title">Ideas made<br><em>tangible.</em></h2><p class="section-intro-copy">Project summaries focus on the problem, documented system design, technologies, and current evidence. Personal contribution is identified separately wherever the source material does not specify it.</p></div>
+
       <div class="work-grid">
-        <article class="work-card work-large">
-          <div class="work-image image-wms"><div class="mock-dashboard"><div class="mock-side"><i></i><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-heading"></div><div class="mock-metrics"><i></i><i></i><i></i></div><div class="mock-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="mock-lines"></div></div></div><span class="image-caption">INVENTORY · OPERATIONS · SYSTEM DESIGN</span></div>
-          <div class="work-info"><div><span class="work-type">01 / WEB APPLICATION</span><h3>Dunder Mifflin WMS</h3><p>A warehouse management system concept covering inventory operations, warehouse workflows, and role-based functionality.</p><div class="chips"><span>Python</span><span>Django</span><span>Database Design</span></div></div><span class="work-arrow">↗</span></div>
+        <article class="work-card work-large" aria-labelledby="wms-title">
+          <div class="work-image image-wms" role="img" aria-label="Illustration of a warehouse management dashboard with inventory and order metrics">
+            <div class="mock-dashboard" aria-hidden="true"><div class="mock-side"><i></i><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-heading"></div><div class="mock-metrics"><i></i><i></i><i></i></div><div class="mock-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="mock-lines"></div></div></div>
+            <span class="image-caption">ORDER-TO-CASH · PROCUREMENT · INVENTORY</span>
+          </div>
+          <div class="work-info">
+            <div class="work-copy">
+              <span class="work-type">01 / SOFTWARE ENGINEERING LAB · TEAM PROJECT</span>
+              <h3 id="wms-title">Dunder Mifflin Warehouse Management System</h3>
+              <p class="case-lead"><strong>Problem.</strong> Coordinate paper-product inventory, customer orders, purchasing, and warehouse fulfillment while keeping each user limited to the records and actions appropriate to their role.</p>
+              <p><strong>What the team built.</strong> A full-stack warehouse workflow for three roles: Manager, Warehouse Staff, and Sales Representative. Sales Representatives create orders for assigned clients; Managers approve or reject them; Warehouse Staff receive purchase orders and ship approved sales orders.</p>
+              <p><strong>Key workflow.</strong> When an approved order exceeds available stock, the system marks it Awaiting Stock and creates a purchase order for the shortfall. Receiving that purchase order updates stock and can return the linked sales order to Approved. A manual low-stock replenishment workflow is also documented.</p>
+              <p><strong>Technical decisions.</strong> React frontend, Node.js/Express backend, and PostgreSQL; MVC-style separation; JWT authentication; bcrypt password hashing; server-side role and record-ownership checks; parameterized SQL; and atomic transactions with row-level locking for multi-step stock and order operations.</p>
+              <p><strong>Evidence / outcome.</strong> The course report describes a completed, role-based system and records 11 manually executed end-to-end test cases as passing. The report also documents an incremental four-week development process.</p>
+              <p class="contribution"><strong>My individual contribution:</strong> [Add the modules, diagrams, backend/frontend work, or testing tasks you personally owned.]</p>
+              <div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span><span>RBAC</span></div>
+              <p class="project-link-status"><strong>Repository / report:</strong> <span>Link coming soon — add a public project URL.</span></p>
+            </div>
+            <span class="work-arrow" aria-hidden="true">↗</span>
+          </div>
         </article>
-        <article class="work-card">
-          <div class="work-image image-movin"><div class="map-lines"><span class="pin pin-a"></span><span class="pin pin-b"></span><span class="pin pin-c"></span><svg viewBox="0 0 400 180" aria-hidden="true"><path d="M25 145 C100 145 65 40 170 58 S270 170 375 30"/></svg></div><span class="image-caption">CONNECTED OPERATIONS</span></div>
-          <div class="work-info"><div><span class="work-type">02 / CLIENT PROJECT</span><h3>MOVIN Transportation</h3><p>Model design and connectivity report for internal transportation software, using Django and an Agile Scrum workflow.</p><div class="chips"><span>Django</span><span>System Design</span><span>Agile</span></div></div><span class="work-arrow">↗</span></div>
+
+        <article class="work-card" aria-labelledby="movin-title">
+          <div class="work-image image-movin" role="img" aria-label="Illustration of a transportation route connecting fleet locations">
+            <div class="map-lines" aria-hidden="true"><span class="pin pin-a"></span><span class="pin pin-b"></span><span class="pin pin-c"></span><svg viewBox="0 0 400 180"><path d="M25 145 C100 145 65 40 170 58 S270 170 375 30"/></svg></div>
+            <span class="image-caption">FLEET · TRIPS · OPERATIONS</span>
+          </div>
+          <div class="work-info">
+            <div class="work-copy">
+              <span class="work-type">02 / CLIENT DESIGN REPORT</span>
+              <h3 id="movin-title">MOVIN Transportation Management System</h3>
+              <p class="case-lead"><strong>Problem.</strong> Define an internal operations platform for a transportation company to organize fleet, trips, driver records, operational costs, and management oversight.</p>
+              <p><strong>Report scope.</strong> The client design and delivery report describes Administrator, Manager, and Driver roles; fleet and trip management; fuel, maintenance, emergency and other expenses; salary and commission settings; document tracking; dashboards; and audit logs.</p>
+              <p><strong>System design.</strong> The report separates the platform into user-interface, application/business, and data layers. Django is recorded as the technology direction, with an Agile Scrum delivery approach and a 2.5-month project duration.</p>
+              <p><strong>My individual contribution:</strong> [Specify which requirements, models/diagrams, connectivity sections, report chapters, or Django features you personally prepared.]</p>
+              <p><strong>Implementation status:</strong> [Confirm which modules were implemented, tested, or delivered; the report alone does not verify deployment.]</p>
+              <div class="chips"><span>Django direction</span><span>System Design</span><span>Agile Scrum</span><span>Role-based access</span></div>
+              <p class="project-link-status"><strong>Client report / demo:</strong> <span>Link coming soon — add a shareable, approved URL.</span></p>
+            </div>
+            <span class="work-arrow" aria-hidden="true">↗</span>
+          </div>
         </article>
-        <article class="work-card">
-          <div class="work-image image-nlp"><div class="language-art"><strong>বাংলা</strong><span>→</span><code>lemma</code></div><span class="image-caption">LANGUAGE TECHNOLOGY · RESEARCH</span></div>
-          <div class="work-info"><div><span class="work-type">03 / THESIS RESEARCH</span><h3>Bangla Lemmatization</h3><p>Research into Bangla lemmatization with transformer-based language models, dataset preparation, and confidence-weighted learning.</p><div class="chips"><span>NLP</span><span>ByT5 / mT5</span><span>Datasets</span></div></div><span class="work-arrow">↗</span></div>
+
+        <article class="work-card" aria-labelledby="thesis-title">
+          <div class="work-image image-nlp" role="img" aria-label="Bangla text transforming into a normalized lemma representation">
+            <div class="language-art" aria-hidden="true"><strong>বাংলা</strong><span>→</span><code>lemma</code></div>
+            <span class="image-caption">LOW-RESOURCE NLP · MORPHOLOGY</span>
+          </div>
+          <div class="work-info">
+            <div class="work-copy">
+              <span class="work-type">03 / UNDERGRADUATE THESIS</span>
+              <h3 id="thesis-title">PoS-Aware and Confidence-Weighted Bangla Lemmatization</h3>
+              <p class="case-lead"><strong>Research question — working wording.</strong> How can part-of-speech information and confidence-weighted training be used with transformer-based models to improve Bangla inflected-word-to-lemma prediction? Confirm or replace this wording with the approved thesis question.</p>
+              <p><strong>My documented work.</strong> Reviewed 26 papers and resources across Bangla lemmatization, morphology, datasets, and related NLP. The review compares methods, data coverage, evaluation setups, and reported limitations.</p>
+              <p><strong>Approach.</strong> The thesis title specifies ByT5 and mT5. The current dataset plan is to combine inflected-word/lemma pairs from multiple sources, preprocess them consistently, and examine dataset bias. POS-aware inputs and confidence-weighted loss are part of the stated research direction.</p>
+              <p><strong>Current findings / status.</strong> The literature review identifies inconsistent datasets and evaluation protocols as barriers to fair comparison. No original model scores or final experimental findings have been supplied for this portfolio yet.</p>
+              <p class="contribution"><strong>Update before publishing:</strong> [Add the final dataset sources and sizes, preprocessing steps, experiment status, measured results, and your exact contribution.]</p>
+              <div class="chips"><span>Bangla NLP</span><span>ByT5</span><span>mT5</span><span>POS-aware modeling</span><span>Dataset analysis</span></div>
+              <p class="project-link-status"><strong>Paper / code:</strong> <span>Link coming soon — add a public thesis or repository URL if available.</span></p>
+            </div>
+            <span class="work-arrow" aria-hidden="true">↗</span>
+          </div>
         </article>
       </div>
-      <p class="quiet-note">Project summaries are based on academic and development work. Public demo links are added only when verified.</p>
     </section>
 
-    <section class="content-section experience-section" id="experience">
-      <div class="section-heading"><span>03 / EXPERIENCE & EDUCATION</span><i></i></div>
-      <div class="section-intro"><p class="serif-heading">Learning through<br><em>doing.</em></p><p class="section-intro-copy">Growing through professional practice, academic projects, and the habit of building things from the ground up.</p></div>
+    <section class="content-section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><span>03 / PROFESSIONAL EXPERIENCE</span><i aria-hidden="true"></i></div>
+      <div class="section-intro"><h2 class="serif-heading" id="experience-title">Learning through<br><em>real work.</em></h2><p class="section-intro-copy">Responsibilities below reflect the information in my CV. Specific feature ownership and measurable outcomes are left for me to complete.</p></div>
       <div class="experience-list">
-        <article><div class="experience-date">OCT 2026 — PRESENT</div><div><span class="experience-label">PROFESSIONAL EXPERIENCE</span><h3>Software Development Intern</h3><p class="experience-place">IBIZN</p><p>Developing practical software engineering experience in a professional environment, learning team workflows, and contributing to development work.</p></div><span class="experience-status">CURRENT</span></article>
-        <article><div class="experience-date">2026</div><div><span class="experience-label">EDUCATION</span><h3>Bachelor of Computer Science and Engineering</h3><p class="experience-place">International University of Business Agriculture and Technology · IUBAT</p><p>CGPA: <strong>3.83 / 4.00</strong></p></div><span class="experience-status">COMPLETED</span></article>
+        <article>
+          <div class="experience-date">OCT 2026 — PRESENT</div>
+          <div>
+            <span class="experience-label">SOFTWARE DEVELOPMENT INTERNSHIP</span>
+            <h3>Software Development Intern</h3>
+            <p class="experience-place">IBIZN</p>
+            <ul class="responsibility-list">
+              <li>Develop and maintain software applications using Python and Django.</li>
+              <li>Collaborate with designers using Figma to implement responsive, user-friendly interfaces.</li>
+              <li>Tools listed for the role: Python, Django, HTML, CSS, JavaScript, Figma, and Visual Studio Code.</li>
+            </ul>
+            <p class="contribution"><strong>Specific features/modules delivered:</strong> [Add feature names, your ownership, and any verifiable outcome.]</p>
+          </div>
+          <span class="experience-status">CURRENT</span>
+        </article>
       </div>
     </section>
 
-    <section class="content-section skills-section" id="skills">
-      <div class="section-heading"><span>04 / MY TOOLKIT</span><i></i></div>
-      <div class="section-intro"><p class="serif-heading">Tools for<br><em>the journey.</em></p><p class="section-intro-copy">Technologies and concepts I have used in projects, academic work, and hands-on practice. I'm continuously expanding this toolkit.</p></div>
-      <div class="skill-categories">
-        <article><span>01</span><div><h3>Programming</h3><p>Python <b>·</b> JavaScript <b>·</b> C <b>·</b> C++</p></div></article>
-        <article><span>02</span><div><h3>Web & Backend</h3><p>Django <b>·</b> HTML <b>·</b> CSS <b>·</b> REST concepts</p></div></article>
-        <article><span>03</span><div><h3>Data & Research</h3><p>SQL <b>·</b> NLP <b>·</b> Dataset preprocessing <b>·</b> ByT5 / mT5 research</p></div></article>
-        <article><span>04</span><div><h3>Tools & Practices</h3><p>Git <b>·</b> GitHub <b>·</b> VS Code <b>·</b> Agile / Scrum</p></div></article>
+    <section class="content-section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><span>04 / SKILLS & TOOLS</span><i aria-hidden="true"></i></div>
+      <div class="section-intro"><h2 class="serif-heading" id="skills-title">A practical<br><em>toolkit.</em></h2><p class="section-intro-copy">Grouped by where the technologies appear in my internship record, project report, or academic work—not as a claim of equal proficiency.</p></div>
+      <div class="skill-groups">
+        <article class="skill-group">
+          <div><span class="skill-evidence">INTERNSHIP / PROJECT WORK</span><h3>Used in documented work</h3></div>
+          <p>Python · Django · HTML · CSS · JavaScript · Figma · React · Node.js · Express · PostgreSQL</p>
+          <small>Python/Django and interface work are listed in the internship CV; React, Node.js/Express, and PostgreSQL are documented in the Dunder Mifflin team project report.</small>
+        </article>
+        <article class="skill-group">
+          <div><span class="skill-evidence">TOOLS</span><h3>Development workflow</h3></div>
+          <p>Git · GitHub · Visual Studio Code</p>
+          <small>Listed in the user's CV and development workflow.</small>
+        </article>
+        <article class="skill-group">
+          <div><span class="skill-evidence">COURSEWORK / RESEARCH</span><h3>Additional technologies and concepts</h3></div>
+          <p>C · C++ · MySQL · MongoDB · SQL · MVC · JWT · bcrypt · Role-based access control · Database transactions · Agile / Scrum · NLP · ByT5 · mT5</p>
+          <small>These appear in academic, project-report, or research materials. They should not be read as a claim of professional-level proficiency in every item.</small>
+        </article>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="section-heading"><span>05 / LET'S CONNECT</span><i></i></div>
-      <div class="contact-inner"><p class="hero-greeting">Have a project or opportunity?</p><h2>Let's build<br>something <em>meaningful.</em></h2><p>I'm open to connecting about software development opportunities, collaborative projects, and ideas worth building.</p><a class="primary-button" href="mailto:mdmonjurulislamshanto7@gmail.com">Send me a message <span>↗</span></a></div>
-      <footer class="site-footer"><a href="mailto:mdmonjurulislamshanto7@gmail.com">mdmonjurulislamshanto7@gmail.com</a><div><a href="https://github.com/shanto137644" target="_blank" rel="noreferrer">GITHUB ↗</a><span>·</span><span>DHAKA, BANGLADESH</span></div><small>DESIGNED & BUILT BY MD MONJURUL ISLAM SHANTO · © <span id="yearFooter"></span></small></footer>
+    <section class="content-section education-section" id="education" aria-labelledby="education-title">
+      <div class="section-heading"><span>05 / EDUCATION</span><i aria-hidden="true"></i></div>
+      <div class="education-card">
+        <div><span class="education-year">2026</span><span class="education-label">BACHELOR'S DEGREE</span></div>
+        <div>
+          <h2 id="education-title">Bachelor of Computer Science and Engineering (BCSE)</h2>
+          <p>International University of Business Agriculture and Technology (IUBAT), Dhaka, Bangladesh</p>
+          <strong>CGPA: 3.83 / 4.00</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading"><span>06 / CONTACT</span><i aria-hidden="true"></i></div>
+      <div class="contact-inner">
+        <p class="hero-greeting">Open to junior software engineering opportunities.</p>
+        <h2 id="contact-title">Let's build<br>something <em>useful.</em></h2>
+        <p>For Python/Django, backend development, or software engineering opportunities, contact me by email or explore my public GitHub work.</p>
+        <div class="contact-actions">
+          <a class="primary-button" href="mailto:mdmonjurulislamshanto7@gmail.com">Email Md Monjurul Islam Shanto <span aria-hidden="true">↗</span></a>
+          <a class="secondary-button" href="https://github.com/shanto137644" target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="resume-note">Résumé PDF: updated file not yet published. Provide an updated PDF to enable the download button.</p>
+      </div>
+      <footer class="site-footer">
+        <a href="mailto:mdmonjurulislamshanto7@gmail.com">mdmonjurulislamshanto7@gmail.com</a>
+        <div><a href="https://github.com/shanto137644" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><span aria-hidden="true">·</span><span>DHAKA, BANGLADESH</span></div>
+        <small>DESIGNED & BUILT BY MD MONJURUL ISLAM SHANTO · © <span id="yearFooter"></span></small>
+      </footer>
     </section>
   </main>
 
-  <button class="chat-launcher" id="chatLauncher" aria-label="Open contact card" aria-expanded="false"><span class="chat-spark">✳</span><span>Let's connect</span></button>
-  <aside class="contact-popover" id="contactPopover" aria-hidden="true"><button id="closePopover" aria-label="Close contact card">×</button><span class="popover-kicker">A NOTE FROM SHANTO</span><h3>Have something<br>in mind?</h3><p>I'm always interested in thoughtful conversations and new opportunities.</p><a href="mailto:mdmonjurulislamshanto7@gmail.com">Write me an email ↗</a></aside>
+  <button class="chat-launcher" id="chatLauncher" type="button" aria-label="Open contact details" aria-expanded="false" aria-controls="contactPopover"><span class="chat-spark" aria-hidden="true">✳</span><span>Let's connect</span></button>
+  <aside class="contact-popover" id="contactPopover" role="dialog" aria-labelledby="popoverTitle" aria-hidden="true">
+    <button id="closePopover" type="button" aria-label="Close contact details">×</button>
+    <span class="popover-kicker">CONTACT</span>
+    <h2 id="popoverTitle">Have something<br>in mind?</h2>
+    <p>I'm interested in thoughtful conversations and junior software development opportunities.</p>
+    <a href="mailto:mdmonjurulislamshanto7@gmail.com">Email me at mdmonjurulislamshanto7@gmail.com ↗</a>
+  </aside>
 </body>
 </html>
