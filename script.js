@@ -1,77 +1,92 @@
 'use strict';
-const $ = (s, root = document) => root.querySelector(s);
-const $$ = (s, root = document) => [...root.querySelectorAll(s)];
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const year = new Date().getFullYear();
 $('#year').textContent = year;
 $('#yearFooter').textContent = year;
 
-const themeToggle = $('#themeToggle');
-const savedTheme = localStorage.getItem('shanto-portfolio-theme');
-if (savedTheme === 'dark') document.body.classList.add('dark');
-function updateThemeLabel() {
-  const dark = document.body.classList.contains('dark');
-  themeToggle.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-  $('span', themeToggle).textContent = dark ? 'Switch to light mode' : 'Switch appearance';
-}
-updateThemeLabel();
-themeToggle.addEventListener('click', () => {
-  document.body.classList.toggle('dark');
-  localStorage.setItem('shanto-portfolio-theme', document.body.classList.contains('dark') ? 'dark' : 'light');
-  updateThemeLabel();
-});
-
-const menuToggle = $('#menuToggle');
-const mobileNav = $('#mobileNav');
-menuToggle.addEventListener('click', () => {
-  const open = mobileNav.classList.toggle('open');
-  menuToggle.setAttribute('aria-expanded', String(open));
-  menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-});
-$$('#mobileNav a').forEach(a => a.addEventListener('click', () => {
-  mobileNav.classList.remove('open');
-  menuToggle.setAttribute('aria-expanded', 'false');
-  menuToggle.setAttribute('aria-label', 'Open navigation');
-}));
-
-const progressBar = $('#progressBar');
-let ticking = false;
+const progress = $('#progressBar');
+let progressTicking = false;
 function updateProgress() {
-  const total = document.documentElement.scrollHeight - window.innerHeight;
-  progressBar.style.width = (total > 0 ? Math.min(100, window.scrollY / total * 100) : 0) + '%';
-  ticking = false;
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  progress.style.width = (max > 0 ? Math.min(100, window.scrollY / max * 100) : 0) + '%';
+  progressTicking = false;
 }
 window.addEventListener('scroll', () => {
-  if (!ticking) {
+  if (!progressTicking) {
     requestAnimationFrame(updateProgress);
-    ticking = true;
+    progressTicking = true;
   }
 }, { passive: true });
 updateProgress();
 
-const revealTargets = $$('.section-label, .hero-main, .two-col, .facts, .intro-row, .skill-list article, .timeline article, .project-card, .education, .contact-body');
-if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+const navLinks = $$('.rail-nav a');
+const sections = $$('main section[id]');
+if ('IntersectionObserver' in window) {
+  const activeObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach(link => {
+        const active = link.getAttribute('href') === '#' + entry.target.id;
+        link.classList.toggle('active', active);
+        if (active) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    });
+  }, { rootMargin: '-38% 0px -52% 0px' });
+  sections.forEach(section => activeObserver.observe(section));
+
   const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
+      entry.target.classList.add('is-visible');
       revealObserver.unobserve(entry.target);
     }
-  }), { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
-  revealTargets.forEach(el => el.classList.add('reveal') || revealObserver.observe(el));
+  }), { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+  $$('.content-section, .work-card, .experience-list article, .contact-inner').forEach(el => {
+    el.classList.add('will-reveal');
+    revealObserver.observe(el);
+  });
 } else {
-  revealTargets.forEach(el => el.classList.add('visible'));
+  $$('.content-section, .work-card, .experience-list article, .contact-inner').forEach(el => el.classList.add('is-visible'));
 }
 
-const sections = $$('main section[id]');
-const navLinks = $$('.side-nav a');
-if ('IntersectionObserver' in window && sections.length && navLinks.length) {
-  const navObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    navLinks.forEach(link => {
-      const active = link.getAttribute('href') === '#' + entry.target.id;
-      link.classList.toggle('active', active);
-      if (active) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    });
-  }), { rootMargin: '-35% 0px -55% 0px' });
-  sections.forEach(section => navObserver.observe(section));
+const chatLauncher = $('#chatLauncher');
+const contactPopover = $('#contactPopover');
+const closePopover = $('#closePopover');
+function setPopover(open) {
+  contactPopover.classList.toggle('open', open);
+  contactPopover.setAttribute('aria-hidden', String(!open));
+  chatLauncher.setAttribute('aria-expanded', String(open));
 }
+chatLauncher.addEventListener('click', () => setPopover(!contactPopover.classList.contains('open')));
+closePopover.addEventListener('click', () => setPopover(false));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') setPopover(false);
+});
+document.addEventListener('click', event => {
+  if (!contactPopover.contains(event.target) && !chatLauncher.contains(event.target)) setPopover(false);
+});
+
+const mobileMenu = $('#mobileMenu');
+mobileMenu.addEventListener('click', () => {
+  const open = mobileMenu.getAttribute('aria-expanded') !== 'true';
+  mobileMenu.setAttribute('aria-expanded', String(open));
+  mobileMenu.textContent = open ? '×' : '☰';
+  let panel = $('#mobileNavPanel');
+  if (!panel) {
+    panel = document.createElement('nav');
+    panel.id = 'mobileNavPanel';
+    panel.className = 'mobile-nav-panel';
+    panel.innerHTML = '<a href="#work">Selected work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>';
+    $('.topbar').append(panel);
+    panel.addEventListener('click', event => {
+      if (event.target.closest('a')) {
+        panel.remove();
+        mobileMenu.textContent = '☰';
+        mobileMenu.setAttribute('aria-expanded', 'false');
+      }
+    });
+  } else {
+    panel.remove();
+  }
+});
