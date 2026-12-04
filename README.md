@@ -1,46 +1,34 @@
-# Md Monjurul Islam Shanto — Developer Portfolio
+# Md Monjurul Islam Shanto — Portfolio
 
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="Md Monjurul Islam Shanto — Software Developer" width="100%">
-</p>
+A responsive, sky-inspired single-page portfolio for **Md Monjurul Islam Shanto**.
 
-<p align="center">
-  <a href="https://shanto137644.github.io/md-monjurul-islam-portfolio/">Live Portfolio</a> ·
-  <a href="https://github.com/shanto137644">GitHub Profile</a> ·
-  <a href="mailto:mdmonjurulislamshanto7@gmail.com">Contact</a>
-</p>
+**Live website:** https://shanto137644.github.io/md-monjurul-islam-portfolio/
 
-A minimalist, responsive single-page portfolio for **Md Monjurul Islam Shanto**, Software Development Intern and BCSE graduate from IUBAT, Bangladesh.
+## Design
+
+Inspired by the supplied portfolio reference: cloud-sky photography, a fixed profile rail, airy typography, floating project cards, soft blue tones, and a floating contact interaction.
 
 ## Features
 
-- Fixed profile sidebar and section navigation on desktop
+- Fixed profile sidebar with active section navigation
+- Full-screen sky-inspired hero and responsive layout
+- Floating project cards and custom CSS project illustrations
+- Scroll progress and subtle reveal animations
+- Floating contact card with email action
 - Responsive mobile navigation
-- Smooth anchor scrolling and active-section indicator
-- Dark/light theme toggle with saved preference
-- Scroll progress bar and reveal animations
-- Reduced-motion support and visible keyboard focus states
-- Project, experience, education, skills, and contact sections
+- Keyboard-accessible controls and reduced-motion support
 
 ## Built with
 
-HTML5 · CSS3 · JavaScript · GitHub Pages
+HTML5 · CSS3 · Vanilla JavaScript · GitHub Pages
 
 ## Run locally
-
-Open `index.html` in a browser, or start a local server:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
-
-## Deployment
-
-The GitHub Actions workflow in `.github/workflows/deploy.yml` deploys the site to GitHub Pages when changes are pushed to `main`.
-
-**Live website:** https://shanto137644.github.io/md-monjurul-islam-portfolio/
+Open http://localhost:8000.
 
 ## Repository structure
 
@@ -48,13 +36,10 @@ The GitHub Actions workflow in `.github/workflows/deploy.yml` deploys the site t
 .
 ├── .github/workflows/deploy.yml
 ├── assets/
-│   └── profile-banner.svg
 ├── index.html
 ├── styles.css
 ├── script.js
 └── README.md
 ```
-
----
 
 Designed and maintained by **Md Monjurul Islam Shanto**.
