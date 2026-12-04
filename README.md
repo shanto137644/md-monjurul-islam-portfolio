@@ -1,22 +1,24 @@
-# Md Monjurul Islam Shanto — Portfolio
+# Md Monjurul Islam Shanto — Software Developer Portfolio
 
-A responsive, sky-inspired single-page portfolio for **Md Monjurul Islam Shanto**.
+A responsive portfolio focused on Python, Django, backend engineering, and documented academic/software project work.
 
 **Live website:** https://shanto137644.github.io/md-monjurul-islam-portfolio/
 
-## Design
+## Portfolio sections
 
-Inspired by the supplied portfolio reference: cloud-sky photography, a fixed profile rail, airy typography, floating project cards, soft blue tones, and a floating contact interaction.
+- Professional introduction and target roles
+- Dunder Mifflin Warehouse Management System case study
+- MOVIN Transportation Management System design report summary
+- Bangla lemmatization thesis overview
+- Software Development Internship at IBIZN
+- Skills grouped by project/internship evidence and coursework/research
+- Education, contact details, and résumé placeholder
 
-## Features
+## Accuracy notes
 
-- Fixed profile sidebar with active section navigation
-- Full-screen sky-inspired hero and responsive layout
-- Floating project cards and custom CSS project illustrations
-- Scroll progress and subtle reveal animations
-- Floating contact card with email action
-- Responsive mobile navigation
-- Keyboard-accessible controls and reduced-motion support
+Some project-specific individual contributions, public project URLs, thesis experiment results, and internship feature outcomes are intentionally marked as placeholders because the available source material does not establish them.
+
+The résumé download is not enabled until an updated, approved PDF is added to the repository as `assets/resume.pdf`. Older CV drafts were not published because their education status, project details, and LinkedIn URLs are inconsistent or incomplete.
 
 ## Built with
 
@@ -41,5 +43,3 @@ Open http://localhost:8000.
 ├── script.js
 └── README.md
 ```
-
-Designed and maintained by **Md Monjurul Islam Shanto**.
