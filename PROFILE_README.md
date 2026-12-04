@@ -5,7 +5,7 @@ Then add this file as README.md in that repository.
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shanto137644/md-monjurul-islam-portfolio/main/assets/profile-banner.svg" alt="Md Monjurul Islam Shanto — Software Developer" width="100%">
+  <img src="https://raw.githubusercontent.com/shanto137644/shanto137644/main/assets/profile-banner.svg" alt="Md Monjurul Islam Shanto — Software Developer" width="100%">
 
   <h1>Hi, I'm Md Monjurul Islam Shanto 👋</h1>
   <h3>Software Developer | BCSE, IUBAT | Dhaka, Bangladesh</h3>
@@ -57,9 +57,23 @@ I'm a Computer Science and Engineering graduate from the **International Univers
 ## GitHub snapshot
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shanto137644&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&cache_seconds=86400" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanto137644&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages">
+  <a href="https://github.com/shanto137644">
+    <img src="https://img.shields.io/github/followers/shanto137644?style=for-the-badge&logo=github&label=Followers&labelColor=111a16&color=24372b" alt="GitHub followers">
+  </a>
+  <a href="https://github.com/shanto137644?tab=repositories">
+    <img src="https://img.shields.io/github/stars/shanto137644?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=Stars&labelColor=111a16&color=647b43" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/shanto137644/md-monjurul-islam-portfolio/commits/main">
+    <img src="https://img.shields.io/github/last-commit/shanto137644/md-monjurul-islam-portfolio?style=for-the-badge&logo=github&label=Latest%20portfolio%20update&labelColor=111a16&color=647b43" alt="Latest portfolio update">
+  </a>
+  <a href="https://github.com/shanto137644/md-monjurul-islam-portfolio/actions">
+    <img src="https://github.com/shanto137644/md-monjurul-islam-portfolio/actions/workflows/deploy.yml/badge.svg" alt="Portfolio deployment status">
+  </a>
 </div>
+
+<p align="center">
+  <sub>Live profile metrics and project activity. Explore the full <a href="https://github.com/shanto137644?tab=repositories">repository list</a> on GitHub.</sub>
+</p>
 
 ## Let's connect
 
