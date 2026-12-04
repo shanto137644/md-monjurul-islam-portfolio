@@ -1,33 +1,60 @@
-# Md Monjurul Islam Shanto — Portfolio
+# Md Monjurul Islam Shanto — Developer Portfolio
 
-A minimalist, responsive, single-page developer portfolio built with HTML, CSS, and JavaScript. Design direction is inspired by the supplied Wall of Portfolios reference.
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Md Monjurul Islam Shanto — Software Developer" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://shanto137644.github.io/md-monjurul-islam-portfolio/">Live Portfolio</a> ·
+  <a href="https://github.com/shanto137644">GitHub Profile</a> ·
+  <a href="mailto:mdmonjurulislamshanto7@gmail.com">Contact</a>
+</p>
+
+A minimalist, responsive single-page portfolio for **Md Monjurul Islam Shanto**, Software Development Intern and BCSE graduate from IUBAT, Bangladesh.
+
+## Features
+
+- Fixed profile sidebar and section navigation on desktop
+- Responsive mobile navigation
+- Smooth anchor scrolling and active-section indicator
+- Dark/light theme toggle with saved preference
+- Scroll progress bar and reveal animations
+- Reduced-motion support and visible keyboard focus states
+- Project, experience, education, skills, and contact sections
+
+## Built with
+
+HTML5 · CSS3 · JavaScript · GitHub Pages
 
 ## Run locally
 
-Open `index.html` in a browser or run:
+Open `index.html` in a browser, or start a local server:
 
 ```bash
 python -m http.server 8000
 ```
 
-## Live site
+Then visit `http://localhost:8000`.
 
-After GitHub Pages finishes deployment:  
-https://shanto137644.github.io/md-monjurul-islam-portfolio/
+## Deployment
 
-## Deploy
+The GitHub Actions workflow in `.github/workflows/deploy.yml` deploys the site to GitHub Pages when changes are pushed to `main`.
 
-The repository includes a GitHub Actions workflow that publishes the root website to GitHub Pages on pushes to `main`. Enable GitHub Pages in repository Settings → Pages and select GitHub Actions as the build source if GitHub prompts for a source.
+**Live website:** https://shanto137644.github.io/md-monjurul-islam-portfolio/
 
-## Features
+## Repository structure
 
-- Responsive single-page layout with fixed profile navigation on desktop
-- Mobile navigation
-- Dark/light theme with browser-local preference
-- Scroll progress and active-section navigation
-- Animated section reveals with reduced-motion support
-- Semantic HTML and keyboard-visible focus states
+```text
+.
+├── .github/workflows/deploy.yml
+├── assets/
+│   └── profile-banner.svg
+├── index.html
+├── styles.css
+├── script.js
+└── README.md
+```
 
-## Content
+---
 
-Project descriptions summarize academic and development work discussed with the portfolio owner. Repository/demo links are omitted until confirmed. The profile avatar is loaded from the owner's GitHub account.
+Designed and maintained by **Md Monjurul Islam Shanto**.
