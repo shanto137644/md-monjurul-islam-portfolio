@@ -4,9 +4,9 @@
   <h1>Md Monjurul Islam Shanto</h1>
   <p><strong>Software Developer</strong> · BCSE, IUBAT · Dhaka, Bangladesh</p>
 
-  <a href="https://shanto137644.github.io/md-monjurul-islam-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-24372b?style=for-the-badge&logo=googlechrome&logoColor=c9f17a" alt="Open portfolio"></a>
-  <a href="mailto:mdmonjurulislamshanto7@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-647b43?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/shanto137644?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-303b33?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
+  <a href="https://shanto137644.github.io/md-monjurul-islam-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-1C3550?style=for-the-badge&logo=googlechrome&logoColor=A8DCFF" alt="Open portfolio"></a>
+  <a href="mailto:mdmonjurulislamshanto7@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-2F6FED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/shanto137644?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-244766?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
 </div>
 
 <p align="center">
@@ -111,13 +111,13 @@ I’m a Computer Science and Engineering graduate from **International Universit
 
 <div align="center">
   <a href="https://github.com/shanto137644">
-    <img src="https://img.shields.io/github/followers/shanto137644?style=flat-square&logo=github&label=followers&labelColor=111a16&color=647b43" alt="GitHub followers">
+    <img src="https://img.shields.io/github/followers/shanto137644?style=flat-square&logo=github&label=followers&labelColor=0D1B2A&color=2F6FED" alt="GitHub followers">
   </a>
   <a href="https://github.com/shanto137644?tab=repositories">
-    <img src="https://img.shields.io/github/stars/shanto137644?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&logo=github&label=stars&labelColor=111a16&color=647b43" alt="GitHub stars">
+    <img src="https://img.shields.io/github/stars/shanto137644?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&logo=github&label=stars&labelColor=0D1B2A&color=2F6FED" alt="GitHub stars">
   </a>
   <a href="https://github.com/shanto137644/md-monjurul-islam-portfolio/commits/main">
-    <img src="https://img.shields.io/github/last-commit/shanto137644/md-monjurul-islam-portfolio?style=flat-square&logo=github&label=portfolio%20updated&labelColor=111a16&color=647b43" alt="Latest portfolio update">
+    <img src="https://img.shields.io/github/last-commit/shanto137644/md-monjurul-islam-portfolio?style=flat-square&logo=github&label=portfolio%20updated&labelColor=0D1B2A&color=2F6FED" alt="Latest portfolio update">
   </a>
   <a href="https://github.com/shanto137644/md-monjurul-islam-portfolio/actions">
     <img src="https://github.com/shanto137644/md-monjurul-islam-portfolio/actions/workflows/deploy.yml/badge.svg" alt="Portfolio deployment status">
